@@ -107,11 +107,9 @@ class Checker(object):
         cls.snakecase = options.assertive_snakecase
         cls.pattern = options.assertive_test_pattern
 
-    def error(self, node, code, func, **kwargs):
-        if self.snakecase:
-            func = re.sub(r'([A-Z])', r'_\1', func).lower()
-        message = code + ' ' + getattr(self, code).format(func=func, **kwargs)
-        return (node.lineno, node.col_offset, message, self)
+    def error(self, node, code, func):
+        """TODO: Implement this function"""
+        pass
 
     def run(self):
         # Skip files that don't match a configured pattern.
