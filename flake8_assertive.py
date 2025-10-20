@@ -115,7 +115,7 @@ class Checker(object):
 
     def run(self):
         # Skip files that don't match a configured pattern.
-        if self.pattern and not fnmatch.fnmatch(self.filename, self.pattern):
+        if not fnmatch.fnmatch(self.filename, self.pattern) and self.pattern:
             return
 
         # Visit all of the assert method calls in the tree.
