@@ -142,7 +142,7 @@ class Checker(object):
     def check_assertalmostequal(self, node):
         if any(arg for arg in args(node) if is_function_call(arg, 'round')):
             yield self.error(node, 'A501',
-                             'built-in rounding of assertAlmostEqual',
+                             'assertAlmostEqual',
                              op='round')
 
     def check_assertnotequal(self, node):
