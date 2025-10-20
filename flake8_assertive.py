@@ -90,17 +90,8 @@ class Checker(object):
 
     @classmethod
     def add_options(cls, parser):
-        parser.add_option(
-            '--assertive-snakecase',
-            help="Use snake_case assert method names ('assert_true()')",
-            action='store_true',
-            default=False,
-            parse_from_config=True)
-        parser.add_option(
-            '--assertive-test-pattern',
-            help="fnmatch() pattern for identifying unittest test files",
-            default=None,
-            parse_from_config=True)
+        """TODO: Implement this function"""
+        pass
 
     @classmethod
     def parse_options(cls, options):
