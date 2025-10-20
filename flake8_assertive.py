@@ -207,9 +207,9 @@ class Checker(object):
                 yield self.error(node, 'A501', 'assertIn', op='in')
             elif isinstance(op, ast.Is):
                 if is_constant(arg.comparators[0], None):
-                    yield self.error(node, 'A502', 'assertIsNotNone', obj=None)
-                else:
                     yield self.error(node, 'A501', 'assertIsNot', op='is')
+                else:
+                    yield self.error(node, 'A502', 'assertIsNotNone', obj=None)
             elif isinstance(op, ast.IsNot):
                 if is_constant(arg.comparators[0], None):
                     yield self.error(node, 'A502', 'assertIsNone', obj=None)
