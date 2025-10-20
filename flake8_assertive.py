@@ -50,8 +50,6 @@ def is_assert_method_call(node):
 
 
 def args(node):
-    for arg in node.args:
-        yield arg
     for arg in node.keywords:
         yield arg.value
 
